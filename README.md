@@ -7,7 +7,6 @@ I'm a Doctoral Student in Machine Learning and a Fellow at the [ETH AI Center](h
 - AI Safety
 - Causality
 - Privacy
-- Interpretability
 
 ### More About Me
 
