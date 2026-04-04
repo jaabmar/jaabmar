@@ -4,7 +4,7 @@ I'm a Doctoral Student in Machine Learning and a Fellow at the [ETH AI Center](h
 
 ### More About Me
 
-- [Personal Website](https://sml.inf.ethz.ch/group/javiera/)
+- [Personal Website](https://jaabmar.github.io/)
 - [Google Scholar Profile](https://scholar.google.es/citations?user=gGHkUhkAAAAJ&hl=es)
 
 If you're interested in discussing ideas or potential collaborations, feel free to reach out!
